@@ -1,2 +1,2 @@
-# b15project
+# Rudhraproject
 This is playground for batch15 champs git practice
